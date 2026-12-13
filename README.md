@@ -2,6 +2,16 @@
 
 在本机看图、量尺寸、还原图纸、建模和拆分装配。用浏览器打开一个工作台，就能把生成的 STEP 或 DXF 送入 XYCAD，继续测量、查看装配结构或导出三视图。无需注册，图纸由本机处理。
 
+## 使用与分发
+
+**本项目原创部分可免费使用、商用和闭源二次开发，无需公开源码。** 对外分发原版或衍生版时，只需在 README、随附说明或产品“关于”页等接收者可见的位置，注明一次原始仓库地址。
+
+> 原始仓库　<https://github.com/zhao960728-crypto/xy-engineering-workbench>
+
+整套工作台和单独模块均可使用上面的地址。仅内部使用或向客户交付生成的图纸、模型、报告时，无需在成果上署名或加水印。
+
+原有 MIT 授权继续有效，第三方组件按各自许可使用。详见[授权全文](LICENSE)和[组件出处](NOTICE)。
+
 ## 快速开始
 
 安装 Node.js 22.2 或更高版本，运行以下命令。查看器和折弯计算无需 npm 依赖。
@@ -66,4 +76,4 @@ npm test
 .\.venv\Scripts\python.exe -m pytest -q engine restore/tests
 ```
 
-未设置 `FREECAD_PYTHON` 时，Node 测试会跳过 FreeCAD 建模联测。测试使用合成示例，不包含客户原图或生产资料。原组件的出处和许可见 [LICENSE](LICENSE)。
+未设置 `FREECAD_PYTHON` 时，Node 测试会跳过 FreeCAD 建模联测。测试使用合成示例，不包含客户原图或生产资料。

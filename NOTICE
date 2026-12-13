@@ -1,0 +1,17 @@
+XY 工程工作台 / XY Engineering Workbench
+Copyright (c) 2026 XY (zhao960728-crypto / 阿阳有想法)
+
+分发本项目原创部分时，按 LICENSE 注明以下地址一次即可。
+https://github.com/zhao960728-crypto/xy-engineering-workbench
+
+以下旧仓库地址仅用于记录来源，无需在分发时逐一列出。
+
+看图与测量                  https://github.com/zhao960728-crypto/XYCAD
+图纸还原                    https://github.com/zhao960728-crypto/xy-drawing-restore
+参数化建模                  https://github.com/zhao960728-crypto/xy-cad-modeling
+工程引擎                    https://github.com/zhao960728-crypto/xy-ecs-codex-server
+
+原先采用 MIT 许可的建模与引擎代码仍可按对应 MIT 许可使用。
+相关许可保留在 modeling/LICENSE 和 engine/LICENSE.archive。
+查看器和图纸还原工具的第三方声明见 licenses/XYCAD/NOTICE
+及 restore/THIRD_PARTY_NOTICES.md。

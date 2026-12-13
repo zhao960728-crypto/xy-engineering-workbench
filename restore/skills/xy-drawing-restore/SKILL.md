@@ -54,4 +54,4 @@ metadata:
 
 ## 许可与来源
 
-本技能的原创代码与文档可免费商用和闭源二开。对外分发原版或衍生版时，只需注明一次原始仓库地址。 [原始仓库](https://github.com/zhao960728-crypto/xy-drawing-restore) · [授权全文](LICENSE) · [第三方依赖](THIRD_PARTY_NOTICES.md)
+本技能的原创代码与文档可免费商用和闭源二开。对外分发原版或衍生版时，只需注明一次原始仓库地址。 [原始仓库](https://github.com/zhao960728-crypto/xy-engineering-workbench) · [授权全文](LICENSE) · [第三方依赖](THIRD_PARTY_NOTICES.md)

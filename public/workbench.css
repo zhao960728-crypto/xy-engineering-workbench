@@ -41,3 +41,6 @@ footer{font-size:13px;border-top:1px solid #e1e9f3;padding-top:15px}
 #result .error{color:#a22c26}
 @media(max-width:1000px){main{grid-template-columns:1fr;gap:22px;margin:20px auto}nav{display:flex;flex-wrap:wrap;gap:4px}nav>*{width:auto;padding:8px 10px;font-size:14px}nav small{display:none}i{margin-left:4px}}
 @media(max-width:720px){.columns{grid-template-columns:1fr}form,section{padding:18px}h1{font-size:23px}#intro{margin-bottom:16px}}
+
+.license{width:min(92vw,1330px);margin:0 auto 24px;text-align:center}
+.license a{color:#0759b5;text-decoration:underline;text-underline-offset:3px}

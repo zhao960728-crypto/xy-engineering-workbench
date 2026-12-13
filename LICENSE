@@ -1,21 +1,43 @@
-XY 工程工作台 • 组件许可说明
+XY 工程工作台 · 原始出处授权
+LicenseRef-XY-Source
+Copyright (c) 2026 XY (zhao960728-crypto / 阿阳有想法)
 
-本仓库保留各组件原有的授权与出处。公开可见不改变各组件的许可范围。
+原始仓库
+https://github.com/zhao960728-crypto/xy-engineering-workbench
 
-XYCAD 原有查看器、解析器与测试
-原始出处 https://github.com/zhao960728-crypto/XYCAD
-参见 licenses/XYCAD/LICENSE 与 licenses/XYCAD/NOTICE。
+发布者及采用本授权的贡献者分别就其有权授权的原创代码、文档和素材，授权任何人
+在全球范围内免费使用、复制、修改、合并、发表、分发、再许可和销售，包括商用、
+闭源二次开发及销售衍生产品。无需公开源代码或支付许可费。
 
-图纸还原技能与工具（restore）
-原始出处 https://github.com/zhao960728-crypto/xy-drawing-restore
-参见 restore/LICENSE、restore/NOTICE 与 restore/THIRD_PARTY_NOTICES.md。
+对外分发含有上述原创内容的原版或衍生版时，唯一条件是在接收者可见的位置注明
+一次上方的原始仓库地址。随附说明、README 或产品“关于”页均可。无论分发整个
+工作台、单独模块还是多个模块，注明一次即可。
 
-FreeCAD 参数化建模的原有代码（modeling 和 examples）
-原始出处 https://github.com/zhao960728-crypto/xy-cad-modeling
-保留 modeling/LICENSE 所载 MIT License。
+仅内部使用或仅交付使用本工具生成的图纸、模型或报告时，无需在成果上署名或加水印。
+本授权不改变原稿、模型、字体及其他第三方内容的权利归属或许可条件。
 
-工程引擎
-原始出处 https://github.com/zhao960728-crypto/xy-ecs-codex-server
-原先以 MIT 发布的引擎代码保留 engine/LICENSE.archive 所载许可。
-本次整合未为此前未单独授权的代码和新增部分另授许可。
-请分别遵循所使用组件的许可。第三方依赖和系统字体按其各自条款使用。
+对同时提供其他许可的原创内容，使用者可选择本授权或相应的其他许可。
+第三方内容适用各自的许可。原创内容按现状提供。在法律允许的范围内，授权人
+不提供任何保证，也不对使用这些内容所致的损失承担责任。
+
+XY Engineering Workbench · Original-source permission
+
+The publisher and each contributor adopting this permission grant everyone a
+worldwide, royalty-free license to use, copy, modify, merge, publish, distribute,
+sublicense and sell their own original code, documentation and assets that they
+are entitled to license. This includes commercial use, closed-source development
+and sales of derivative products. No source disclosure or license fee is required.
+
+The sole condition for distributing the original or modified material is to
+credit the repository URL above once in a place visible to recipients, such as
+the accompanying documentation, a README or an About screen. One credit covers
+the entire workbench or any combination of its modules.
+
+Internal use and delivery of drawings, models or reports generated with these
+tools alone require no credit or watermark on the output. Rights in source
+drawings, models, fonts and third-party material remain unchanged.
+
+For original material also available under another license, recipients may choose
+this permission or the other license. Third-party material remains subject to its
+own terms. The original material is provided as is. To the extent permitted by
+law, each licensor disclaims all warranties and liability for damages from use.

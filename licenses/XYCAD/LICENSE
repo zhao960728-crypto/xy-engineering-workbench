@@ -1,28 +1,43 @@
-原始出处授权 / Original-source permission
+XY 工程工作台 · 原始出处授权
 LicenseRef-XY-Source
-XYCAD
-https://github.com/zhao960728-crypto/XYCAD
+Copyright (c) 2026 XY (zhao960728-crypto / 阿阳有想法)
 
-发布者 zhao960728-crypto 和采用本授权的贡献者，各自授权任何人免费使用、复制、修改、
-合并、发表、分发、再许可及销售其在上方仓库公开的原创内容，包括商用和闭源二次开发。
+原始仓库
+https://github.com/zhao960728-crypto/xy-engineering-workbench
 
-对外分发含有这些原创内容的软件或文档（原版或衍生版）时，唯一条件是注明一次上方的
-原始仓库地址。随附说明、产品“关于”页或其他接收者可见的位置均可。
+发布者及采用本授权的贡献者分别就其有权授权的原创代码、文档和素材，授权任何人
+在全球范围内免费使用、复制、修改、合并、发表、分发、再许可和销售，包括商用、
+闭源二次开发及销售衍生产品。无需公开源代码或支付许可费。
 
-第三方内容适用各自的许可。原创内容按现状提供。在法律允许的范围内，各授权人不提供
-任何保证，也不对使用这些内容所致的损失承担责任。
+对外分发含有上述原创内容的原版或衍生版时，唯一条件是在接收者可见的位置注明
+一次上方的原始仓库地址。随附说明、README 或产品“关于”页均可。无论分发整个
+工作台、单独模块还是多个模块，注明一次即可。
 
-The publisher, zhao960728-crypto, and each contributor who offers work
-under this permission grant everyone a worldwide, royalty-free copyright
-license to use, copy, modify, merge, publish, distribute, sublicense and sell
-their respective original material in the repository named above, including in commercial
-and closed-source products.
+仅内部使用或仅交付使用本工具生成的图纸、模型或报告时，无需在成果上署名或加水印。
+本授权不改变原稿、模型、字体及其他第三方内容的权利归属或许可条件。
 
-If you distribute software or documentation containing that material, in
-original or modified form, the sole condition is to credit its origin once
-by giving the repository URL above. Accompanying documentation, an About
-screen, or another location visible to recipients is sufficient.
+对同时提供其他许可的原创内容，使用者可选择本授权或相应的其他许可。
+第三方内容适用各自的许可。原创内容按现状提供。在法律允许的范围内，授权人
+不提供任何保证，也不对使用这些内容所致的损失承担责任。
 
-Third-party material is subject to its own terms. The original material is
-provided as is. To the extent permitted by law, each licensor disclaims all
-warranties and liability for damages arising from use of the material.
+XY Engineering Workbench · Original-source permission
+
+The publisher and each contributor adopting this permission grant everyone a
+worldwide, royalty-free license to use, copy, modify, merge, publish, distribute,
+sublicense and sell their own original code, documentation and assets that they
+are entitled to license. This includes commercial use, closed-source development
+and sales of derivative products. No source disclosure or license fee is required.
+
+The sole condition for distributing the original or modified material is to
+credit the repository URL above once in a place visible to recipients, such as
+the accompanying documentation, a README or an About screen. One credit covers
+the entire workbench or any combination of its modules.
+
+Internal use and delivery of drawings, models or reports generated with these
+tools alone require no credit or watermark on the output. Rights in source
+drawings, models, fonts and third-party material remain unchanged.
+
+For original material also available under another license, recipients may choose
+this permission or the other license. Third-party material remains subject to its
+own terms. The original material is provided as is. To the extent permitted by
+law, each licensor disclaims all warranties and liability for damages from use.

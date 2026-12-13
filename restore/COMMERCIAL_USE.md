@@ -2,7 +2,7 @@
 
 本项目的原创技能、脚本和文档可免费使用、修改、集成和销售，也可用于闭源产品或收费图纸处理服务。对外分发原版或衍生版时，在随附说明或产品“关于”页注明一次原始仓库地址即可。
 
-原始出处 <https://github.com/zhao960728-crypto/xy-drawing-restore>
+原始出处 <https://github.com/zhao960728-crypto/xy-engineering-workbench>
 
 完整条款见[原始出处授权](LICENSE)。
 

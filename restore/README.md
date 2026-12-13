@@ -15,7 +15,7 @@
 
 ## 授权
 
-本项目原创部分可免费使用、商用和闭源二开。对外分发原版或衍生版时，只需注明一次原始仓库地址。 [授权全文](LICENSE) · [商业使用说明](COMMERCIAL_USE.md)
+本项目原创部分可免费使用、商用和闭源二开。对外分发原版或衍生版时，只需注明一次[原始仓库地址](https://github.com/zhao960728-crypto/xy-engineering-workbench)。 [授权全文](LICENSE) · [商业使用说明](COMMERCIAL_USE.md)
 
 第三方依赖按各自的许可使用。[第三方依赖说明](THIRD_PARTY_NOTICES.md)
 

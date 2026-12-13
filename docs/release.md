@@ -1,6 +1,6 @@
 # 发布、许可与出处声明
 
-发布日期：2026-11-07。原始发布者：zhao960728-crypto（阿阳有想法）。原始仓库：<https://github.com/zhao960728-crypto/XYCAD>。
+XYCAD 已整合至 XY 工程工作台。原始仓库为 <https://github.com/zhao960728-crypto/xy-engineering-workbench>。
 
 XYCAD 的原创部分可免费使用、商用和闭源二开。对外分发原版或衍生版时，注明一次上方的原始仓库地址即可。地址可放在随附说明或产品“关于”页。完整条款见[原始出处授权](../licenses/XYCAD/LICENSE)。
 

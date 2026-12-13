@@ -28,4 +28,4 @@ Each builder writes `result.json` with measurements or an error message. The pla
 
 ## License
 
-[MIT](LICENSE) for the original project source. FreeCAD and its dependencies are installed separately under their respective licenses.
+The original modeling code is available under the [workbench permission](../LICENSE) or the [original MIT license](LICENSE), at your choice. FreeCAD and its dependencies are installed separately under their respective licenses.
