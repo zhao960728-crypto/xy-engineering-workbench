@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540">
+<rect width="100%" height="100%" rx="22" fill="#f4f8fc"/>
+<polyline points="100 395 350 395 705 235 705 70" stroke="#c86b2e" stroke-width="22" stroke-linejoin="round" fill="none"/>
+<polyline points="100 395 350 395 705 235 705 70" stroke="#ffdaab" stroke-width="3" stroke-dasharray="10 5" fill="none"/>
+<g text-anchor="middle" font-family="sans-serif" font-size="32" fill="#143855"><text x="205" y="365">L1</text><text x="665" y="160">L2</text><text x="786" y="250">h</text><text x="410" y="475">L</text></g></svg>

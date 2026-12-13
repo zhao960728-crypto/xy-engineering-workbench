@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>XY 工程工作台</title>
+  <link rel="stylesheet" href="/workbench.css">
+  <script type="module" src="/workbench.mjs"></script>
+</head>
+<body>
+<header><b>XY</b><strong>工程工作台</strong><span class="status">本机处理</span></header>
+<main>
+  <nav aria-label="工程工具">
+    <small>图纸</small>
+    <a href="/viewer">看图与测量 <i>↗</i></a>
+    <button data-mode="restore">图纸还原</button>
+    <button data-mode="inspect">DXF 回读</button>
+    <small>三维</small>
+    <button data-mode="part">零件建模</button>
+    <button data-mode="assembly">装配建模</button>
+    <button data-mode="extrude">DXF 转 STEP</button>
+    <button data-mode="verify">STEP 核对</button>
+    <button data-mode="repair">曲面修复</button>
+    <small>工艺</small>
+    <button data-mode="split">装配拆分</button>
+    <a href="/bending-calculator/index.html">折弯展开 <i>↗</i></a>
+  </nav>
+  <article>
+    <h1 id="title">零件建模</h1>
+    <p id="intro"></p>
+    <div class="columns">
+      <form id="task">
+        <h2>输入</h2>
+        <div id="params">
+          <div class="row"><label for="spec">模型参数 · JSON</label><button type="button" class="link" id="reset">载入示例</button></div>
+          <textarea id="spec" spellcheck="false" rows="13" required></textarea>
+        </div>
+        <label id="upload" hidden>选择本机文件<input type="file" id="file" required></label>
+        <label id="factor" hidden><span></span><input id="scale" type="number" min="0.0001" step="any" required></label>
+        <p id="help"></p>
+        <button id="run" class="primary">生成模型</button>
+      </form>
+      <section>
+        <div class="row"><h2>任务结果</h2><button type="button" id="clear" class="link" hidden>清除结果</button></div>
+        <div id="result" aria-live="polite"></div>
+        <template id="empty">
+          <div class="empty">
+            <svg viewBox="0 0 320 170" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M34 73 129 22 286 95 191 146Z" fill="#e4efff"/>
+              <path d="M34 73v15l157 73 95-51V95M191 146v15"/>
+              <ellipse cx="104" cy="73" rx="18" ry="9" fill="white"/>
+              <ellipse cx="212" cy="98" rx="18" ry="9" fill="white"/>
+              <path stroke-dasharray="4 4" stroke-width="1" d="M73 59l62 28M75 89l58-31M180 83l65 30M183 114l58-32M34 73V20M286 95V36M129 22v-16"/>
+            </svg>
+            <strong>等待运行</strong>
+            <p>任务完成后可在这里预览或下载文件</p>
+          </div>
+        </template>
+        <footer>结果在本机保留 30 分钟。关闭服务前请下载。</footer>
+      </section>
+    </div>
+  </article>
+</main>
+</body>
+</html>

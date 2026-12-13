@@ -1,0 +1,21 @@
+XY 工程工作台 • 组件许可说明
+
+本仓库保留各组件原有的授权与出处。公开可见不改变各组件的许可范围。
+
+XYCAD 原有查看器、解析器与测试
+原始出处 https://github.com/zhao960728-crypto/XYCAD
+参见 licenses/XYCAD/LICENSE 与 licenses/XYCAD/NOTICE。
+
+图纸还原技能与工具（restore）
+原始出处 https://github.com/zhao960728-crypto/xy-drawing-restore
+参见 restore/LICENSE、restore/NOTICE 与 restore/THIRD_PARTY_NOTICES.md。
+
+FreeCAD 参数化建模的原有代码（modeling 和 examples）
+原始出处 https://github.com/zhao960728-crypto/xy-cad-modeling
+保留 modeling/LICENSE 所载 MIT License。
+
+工程引擎
+原始出处 https://github.com/zhao960728-crypto/xy-ecs-codex-server
+原先以 MIT 发布的引擎代码保留 engine/LICENSE.archive 所载许可。
+本次整合未为此前未单独授权的代码和新增部分另授许可。
+请分别遵循所使用组件的许可。第三方依赖和系统字体按其各自条款使用。

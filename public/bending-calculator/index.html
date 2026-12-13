@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>折弯展开计算中心 | XY 工程工作台</title>
+  <meta name="description" content="XY 工程工作台折弯展开与铜排异形折弯计算工具">
+  <link rel="stylesheet" href="/bending-calculator/styles.css?v=20260901">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="返回XY 工程工作台首页">
+      <span class="brand-mark" aria-hidden="true">XY</span>
+      <span><strong>XY 工程工作台</strong><small>折弯展开计算中心</small></span>
+    </a>
+    <div class="internal-notice">按输入尺寸试算，请结合首件实测复核</div>
+    <div class="top-actions">
+
+      <a class="home-link" href="/">返回首页</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题">◐</button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div>
+        <p class="section-kicker">工具</p>
+        <h1 id="pageTitle">折弯展开计算中心</h1>
+        <p>通用钣金展开与铜排展开示例集中在一个页面，输入尺寸后直接得到展开总长和折弯线位置。</p>
+      </div>
+      <div class="unit-note"><strong>统一单位</strong><span>长度 mm，角度 °</span></div>
+    </section>
+
+    <div class="tool-switch" role="tablist" aria-label="选择计算工具">
+      <button class="tool-tab active" id="generalTab" type="button" role="tab" aria-selected="true" aria-controls="generalTool" data-tool="general">
+        <span class="tab-index">01</span>
+        <span><strong>通用展开</strong><small>90°外尺扣除与任意角度补偿</small></span>
+      </button>
+      <button class="tool-tab" id="copperTab" type="button" role="tab" aria-selected="false" aria-controls="copperTool" data-tool="copper">
+        <span class="tab-index">02</span>
+        <span><strong>铜排展开示例</strong><small>当前 4 种参考方案</small></span>
+      </button>
+    </div>
+
+    <section class="tool-panel" id="generalTool" role="tabpanel" aria-labelledby="generalTab">
+      <form class="calculator-grid" id="generalForm" novalidate>
+        <div class="input-column">
+          <div class="panel-heading">
+            <div><h2>参数输入</h2><p>根据模具与板材修正参数</p></div>
+            <button class="text-button" id="resetGeneral" type="button">恢复示例</button>
+          </div>
+
+          <fieldset class="mode-selector">
+            <legend>计算方式</legend>
+            <label class="mode-option selected">
+              <input type="radio" name="calcMode" value="90" checked>
+              <span><strong>90° 外尺扣除</strong><small>按 Q 值、扣除边数和下刀次数计算</small></span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="calcMode" value="angle">
+              <span><strong>任意角度内尺补偿</strong><small>按 K 因子、零件角度和内 R 计算</small></span>
+            </label>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <div class="section-title-row"><legend>各段长度</legend><button class="small-button" id="addSegment" type="button">添加一段</button></div>
+            <div class="segment-list" id="segmentList"></div>
+          </fieldset>
+
+          <fieldset class="form-section parameter-grid">
+            <legend>折弯参数</legend>
+            <label class="field"><span>板厚 T</span><span class="number-wrap"><input id="generalThickness" name="thickness" type="number" min="0.01" step="0.01" value="2"><em>mm</em></span></label>
+            <label class="field"><span>下刀次数 N</span><span class="number-wrap"><input id="generalBendCount" name="bendCount" type="number" min="1" step="1" value="2"><em>次</em></span></label>
+            <label class="field mode-90"><span>Q 值</span><span class="number-wrap"><input id="generalFactor90" type="number" min="0.01" step="0.01" value="1.6"><em>Q</em></span></label>
+            <label class="field mode-90"><span>扣除边数 n</span><span class="number-wrap"><input id="generalDeductionSides" type="number" min="0" step="1" value="2"><em>边</em></span></label>
+            <label class="field mode-angle hidden"><span>K 因子</span><span class="number-wrap"><input id="generalFactorAngle" type="number" min="0" max="1" step="0.01" value="0.35"><em>K</em></span></label>
+            <label class="field mode-angle hidden"><span>零件角度</span><span class="number-wrap"><input id="generalPartAngle" type="number" min="0.01" max="179.99" step="0.01" value="90"><em>°</em></span></label>
+            <label class="field mode-angle hidden"><span>折弯内半径 R</span><span class="number-wrap"><input id="generalRadius" type="number" min="0" step="0.01" value="2"><em>mm</em></span></label>
+          </fieldset>
+
+          <details class="annotation-fields">
+            <summary>补充下料标注信息</summary>
+            <div class="annotation-grid">
+              <label class="field"><span>零件名称</span><input id="partName" type="text" placeholder="如 A相铜排"></label>
+              <label class="field"><span>成品宽度</span><span class="number-wrap"><input id="partWidth" type="number" min="0" step="0.01" placeholder="可选"><em>mm</em></span></label>
+              <label class="field"><span>数量</span><span class="number-wrap"><input id="partQuantity" type="number" min="1" step="1" placeholder="可选"><em>件</em></span></label>
+              <label class="field"><span>材质</span><input id="partMaterial" type="text" list="materialOptions" placeholder="如 T2 紫铜"></label>
+              <label class="field"><span>镀层</span><input id="partCoating" type="text" value="镀锡"></label>
+              <datalist id="materialOptions">
+                <option value="Q235"><option value="SUS304"><option value="SUS316"><option value="SECC"><option value="SPCC"><option value="1060铝"><option value="H59黄铜"><option value="H62黄铜"><option value="T2紫铜"><option value="T3紫铜">
+              </datalist>
+            </div>
+          </details>
+
+          <div class="form-error" id="generalError" role="alert" hidden></div>
+          <button class="primary-button" type="submit">计算展开长度</button>
+        </div>
+
+        <aside class="result-column" aria-live="polite">
+          <div class="result-card empty" id="generalResult">
+            <div class="empty-graphic" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h2>等待计算</h2>
+            <p>输入各段长度和折弯参数，结果会显示在这里。</p>
+          </div>
+          <div class="utility-card">
+            <div class="panel-heading compact"><div><h2>改图展开拉伸距</h2><p>沿用桌面版差值工具</p></div></div>
+            <div class="difference-row">
+              <label class="field"><span>自定义长度</span><input id="customLength" type="number" step="0.01" placeholder="输入目标长度"></label>
+              <label class="field"><span>除数</span><select id="differenceDivisor"><option value="1">1</option><option value="2" selected>2</option></select></label>
+              <button class="secondary-button" id="calculateDifference" type="button">计算</button>
+            </div>
+            <output class="difference-output" id="differenceOutput">先完成上方展开计算</output>
+          </div>
+        </aside>
+      </form>
+    </section>
+
+    <section class="tool-panel hidden" id="copperTool" role="tabpanel" aria-labelledby="copperTab">
+      <div class="scheme-list" id="schemeList" aria-label="铜排折弯方案"></div>
+      <form class="copper-grid" id="copperForm" novalidate>
+        <div class="scheme-visual">
+          <div class="visual-header"><div><span id="schemeNumber">方案 1</span><h2 id="schemeTitle">双折偏移弯</h2></div><button class="text-button" id="loadCopperSample" type="button">载入示例</button></div>
+          <p id="schemeDescription">两端平行，中间通过两次折弯形成偏移。</p>
+          <img id="schemeImage" src="/bending-calculator/picture/image1.svg" alt="双折偏移弯尺寸示意图" width="880" height="560">
+        </div>
+
+        <div class="copper-inputs">
+          <div class="panel-heading"><div><h2>尺寸与校准参数</h2><p>外尺寸输入，可按实测覆盖 K 与内 R</p></div></div>
+          <div class="parameter-grid" id="copperFields"></div>
+          <div class="calibration-row">
+            <label class="field"><span>K 因子</span><span class="number-wrap"><input id="copperK" type="number" min="0" max="1" step="0.01" value="0.5"><em>K</em></span></label>
+            <label class="field"><span>折弯内 R</span><span class="number-wrap"><input id="copperRadius" type="number" min="0" step="0.01" placeholder="按厚度推荐"><em>mm</em></span><small id="radiusHint">留空时按厚度自动推荐</small></label>
+          </div>
+          <div class="form-error" id="copperError" role="alert" hidden></div>
+          <button class="primary-button" type="submit">计算铜排展开</button>
+        </div>
+
+        <aside class="copper-result result-card empty" id="copperResult" aria-live="polite">
+          <div class="empty-graphic" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h2>等待计算</h2>
+          <p>选择方案并输入尺寸后，显示展开总长与折弯线位置。</p>
+        </aside>
+      </form>
+    </section>
+
+    <section class="safety-note">
+      <strong>生产提示</strong>
+      <p>计算结果用于下料参考。正式生产前请结合模具、回弹补偿和首件实测复核。</p>
+    </section>
+  </main>
+
+  <script src="/bending-calculator/calculator-core.js?v=20260901"></script>
+  <script src="/bending-calculator/calculator.js?v=20260901"></script>
+</body>
+</html>

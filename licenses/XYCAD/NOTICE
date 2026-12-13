@@ -1,0 +1,17 @@
+XYCAD
+Copyright (c) 2026 zhao960728-crypto (阿阳有想法) and XYCAD contributors.
+Original source / 原始出处: https://github.com/zhao960728-crypto/XYCAD
+
+分发 XYCAD 的原创部分时，注明一次上方的仓库地址即可。授权全文见 LICENSE。
+For XYCAD's original work, a single credit using the URL above is sufficient
+under LICENSE. Commercial use and closed-source derivatives are permitted.
+
+Optional external component / 可选外部组件:
+sldprt2step — https://github.com/BlinkingSun/sldprt2step
+Verified revision: fa954124f4f126e0c465c8f96454978ac80b812e
+Licensed separately under Apache-2.0; not bundled in this repository.
+If distributed separately or together, retain its original LICENSE and NOTICE.
+
+CAD product and format names identify interoperability targets only.
+Their trademarks belong to their respective owners; no affiliation or
+endorsement by Autodesk, Dassault Systèmes, Siemens or other CAD vendors is implied.

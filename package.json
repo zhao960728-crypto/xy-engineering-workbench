@@ -1,0 +1,20 @@
+{
+  "name": "xy-engineering-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XY 工程工作台 · 本地 CAD 看图测量、图纸还原、零件与装配建模、STEP 回读、三视图导出和折弯展开",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "zhao960728-crypto (阿阳有想法)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhao960728-crypto/xy-engineering-workbench.git"
+  },
+  "homepage": "https://github.com/zhao960728-crypto/xy-engineering-workbench#readme",
+  "engines": {
+    "node": ">=22.2.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}

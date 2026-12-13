@@ -1,0 +1,7 @@
+{
+  "profile": "rectangle",
+  "length": 80,
+  "width": 40,
+  "thickness": 5,
+  "holes": [{"type": "circle", "x": 20, "y": 15, "d": 10}]
+}

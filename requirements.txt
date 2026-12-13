@@ -1,0 +1,2 @@
+-r restore/skills/xy-drawing-restore/scripts/requirements.txt
+cadquery==2.7.0
